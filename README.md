@@ -1,0 +1,2 @@
+# AlgorithmicCompetitionMathematics
+这里存放着B站UP Acoinprogrammer 的算法竞赛-数学的代码块
